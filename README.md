@@ -173,7 +173,7 @@ Please open an issue first for large changes so we can discuss them together.
 
 **Anshdeep Singh**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4f46e5?style=flat-square&logo=globe&logoColor=white)](https://anshdeepofficial1.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4f46e5?style=flat-square&logo=globe&logoColor=white)](https://anshdeepofficial1.tech/)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-e1306c?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/anshdeepofficial1/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshdeepofficial1/)
 
@@ -284,4 +284,4 @@ Made with ❤️ by [Anshdeep Singh](https://github.com/anshdeepofficial1)
 
 ---
 
-**Developer profile:** This repository is part of the public project portfolio of [Anshdeep Singh](https://github.com/anshdeepofficial1). [Anshdeep Singh — official portfolio](https://anshdeepofficial1.vercel.app/about) · [Public project directory](https://anshdeepofficial1.vercel.app/work).
+**Developer profile:** This repository is part of the public project portfolio of [Anshdeep Singh](https://github.com/anshdeepofficial1). [Anshdeep Singh — official portfolio](https://anshdeepofficial1.tech/about) · [Public project directory](https://anshdeepofficial1.tech/work).
