@@ -24,7 +24,7 @@ const faq = [
 ];
 
 const links = [
-  { kind: "glass", icon: GlassWorkIcon, label: "Portfolio", href: "https://anshdeepofficial1.vercel.app/" },
+  { kind: "glass", icon: GlassWorkIcon, label: "Portfolio", href: "https://anshdeepofficial1.tech/" },
   { kind: "brand", icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/anshdeepofficial1/" },
   { kind: "brand", icon: Instagram, label: "Instagram", href: "https://www.instagram.com/anshdeepofficial1/" },
   { kind: "brand", icon: Github, label: "GitHub", href: "https://github.com/anshdeepofficial1" },
