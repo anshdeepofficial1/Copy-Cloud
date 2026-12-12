@@ -15,7 +15,7 @@ const faq = [
 ];
 
 const links = [
-  { icon: Briefcase, label: "Portfolio", href: "https://anshdeepofficial1.vercel.app/" },
+  { icon: Briefcase, label: "Portfolio", href: "https://anshdeepofficial1.tech/" },
   { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/anshdeepofficial1/" },
   { icon: Instagram, label: "Instagram", href: "https://www.instagram.com/anshdeepofficial1/" },
   { icon: Github, label: "GitHub", href: "https://github.com/anshdeepofficial1" },
